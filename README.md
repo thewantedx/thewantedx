@@ -16,6 +16,8 @@ Detection Engineering
 
 Outside of cybersecurity, I also enjoy soccer, gaming, and exploring new technologies.
 
+The one who accidentally made me a RE nerd is: DotOfMoon 🌚
+
 📫 Contact: nguyenquanghuy280103@gmail.com
 
 
